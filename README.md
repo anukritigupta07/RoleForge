@@ -542,11 +542,7 @@ Traditional resume builders ask:
 
 > **"What does your resume look like?"**
 
-RoleForge asks:
 
-> **"How well does your profile fit the role you're targeting?"**
-
-That shift—from **document creation to candidate intelligence**—is the core idea behind RoleForge.
 
 ---
 
