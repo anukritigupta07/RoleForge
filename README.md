@@ -405,42 +405,6 @@ Matched:
 
 
 
-# 🔒 Security Considerations
-
-RoleForge is designed with production-style security principles.
-
-* Password hashing
-* JWT authentication
-* Token blacklisting
-* Protected routes
-* Authentication middleware
-* Input validation
-* Environment variables for secrets
-* API authorization
-* Secure file handling
-* Error handling
-* CORS configuration
-
-Sensitive credentials should never be committed to GitHub.
-
----
-
-# ⚙️ Environment Variables
-
-Create a `.env` file in the backend:
-
-```env
-PORT=5000
-
-MONGODB_URI=your_mongodb_connection_string
-
-JWT_SECRET=your_jwt_secret
-
-GEMINI_API_KEY=your_gemini_api_key
-
-CLIENT_URL=http://localhost:5173
-```
-
 ---
 
 # 🚀 Getting Started
